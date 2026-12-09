@@ -8,7 +8,7 @@ School of Freelancing delivers live, instructor-led online training that turns s
 ## What We Offer
 
 ### Freelancing Training
-Live, instructor-led, hands-on training tracks designed to build real freelance careers, each including a Guaranteed Minimum Income (GMI) component and credential verification support.
+Live, instructor-led, hands-on training tracks designed to build real freelance careers, with practical portfolio development, client-acquisition guidance, and credential verification support. Client and earnings outcomes are not guaranteed.
 
 | Program | Modules | Duration | Starting Price |
 |---|---|---|---|
